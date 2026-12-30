@@ -1,12 +1,13 @@
 // Оператор вибору switch (слайди 15-22)
 #include <iostream>
 #include <string>
+#include <vector>
 using namespace std;
 
 // Слайд 19: switch по enum
 void switch_enum() {
     enum week { monday = 1, tuesday, wednesday, thursday, friday, saturday, sunday };
-    int inputs[] = {1, 3, 4, 0};                // що потрапить у default?
+    vector<int> inputs{1, 3, 4, 0};                // що потрапить у default?
     for (int d : inputs) {
         week day = static_cast<week>(d);
         switch (day) {
@@ -20,6 +21,7 @@ void switch_enum() {
         }
     }
 }
+
 
 // Слайд 20: навіщо default
 void switch_default_check() {
